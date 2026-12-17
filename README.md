@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Merhaba!+Ben+Beyzanur+%F0%9F%91%8B;.NET+%26+C%23+ile+uygulamalar+geli%C5%9Ftiriyorum;TypeScript+ile+web+projeleri+yap%C4%B1yorum;Yapay+zeka+ve+g%C3%B6r%C3%BCnt%C3%BC+i%C5%9Fleme+merakl%C4%B1s%C4%B1y%C4%B1m" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Merhaba!+Ben+Beyzanur+%F0%9F%91%8B;TypeScript+ile+web+projeleri+yap%C4%B1yorum;Yapay+zeka+ve+g%C3%B6r%C3%BCnt%C3%BC+i%C5%9Fleme+merakl%C4%B1s%C4%B1y%C4%B1m" alt="Typing SVG" />
   </a>
 </p>
 
