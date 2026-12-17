@@ -1,6 +1,6 @@
 <!-- Başlık -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9a8d4,50:c4b5fd,100:93c5fd&height=200&section=header&text=Beyzanur%20Karademirli&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Yaz%C4%B1l%C4%B1m%20M%C3%BChendisli%C4%9Fi%20%C3%96%C4%9Frencisi&descAlignY=58&descSize=18" />
+  <img src="./assets/header.svg" width="100%" alt="Beyzanur Karademirli" />
 </p>
 
 <p align="center">
