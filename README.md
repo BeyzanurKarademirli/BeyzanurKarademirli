@@ -13,7 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=BeyzanurKarademirli&color=c4b5fd&style=flat-square&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme" />
 </p>
 
----
+<p align="center"><img src="./assets/divider1.svg" width="100%" /></p>
 
 ### 🌸 Hakkımda
 
@@ -23,7 +23,7 @@
 - 🛒 nopCommerce için eklentiler yazdım
 - 🌱 Şu sıralar **TypeScript**, **Kotlin** ve **akıllı şehir** projeleriyle uğraşıyorum
 
----
+<p align="center"><img src="./assets/divider2.svg" width="100%" /></p>
 
 ### 🛠️ Kullandığım Teknolojiler
 
@@ -33,7 +33,7 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,mysql,figma,opencv&perline=10" />
 </p>
 
----
+<p align="center"><img src="./assets/divider3.svg" width="100%" /></p>
 
 ### 🚀 Öne Çıkan Projeler
 
@@ -48,7 +48,7 @@
 | [📚 SmartLibrary](https://github.com/BeyzanurKarademirli/SmartLibrary) | Akıllı kütüphane uygulaması | C# |
 | [🛍️ nopCommerce Eklentileri](https://github.com/BeyzanurKarademirli/Nop.Plugin.Misc.AbandonedCart) | Terk edilen sepet, otomatik kupon, ürün şeridi, kayan duyuru | C# / .NET |
 
----
+<p align="center"><img src="./assets/divider1.svg" width="100%" /></p>
 
 ### 📊 GitHub İstatistiklerim
 
@@ -65,7 +65,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=BeyzanurKarademirli&bg_color=00000000&color=c4b5fd&line=f9a8d4&point=93c5fd&area=true&hide_border=true" />
 </p>
 
----
+<p align="center"><img src="./assets/divider2.svg" width="100%" /></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:93c5fd,50:c4b5fd,100:f9a8d4&height=120&section=footer" />
